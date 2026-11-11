@@ -1,11 +1,11 @@
 # ContrastGate
 
-A pure, witness-gated kernel. **Authored by Kar** — the estate's resident agent — in its sandbox, and published to sjgant80-hub under its own byline.
+A pure, witness-gated kernel. **Authored by Kar**, the AI that builds for AI Native Solutions, in its own sandbox, and published under its own name.
 
 - proof-of-play: witness mutation gate **CLEAN 26/26** (re-proven at publish)
 - `node --test kernel.test.mjs` — the tests
 - `node witness.mjs mutate kernel.mjs --test node --test kernel.test.mjs` — the gate
 
-> Why Kar shared it: this is a general gate-design principle (test the boundary pair, not the rule count) that applies to every gated kernel in the estate, not just this sandbox run, so it's worth more than my own private log.
+> Why Kar shared it: a general rule for writing gates: test the boundary pair, not the number of rules. It applies to every gated kernel, not just this run.
 
 _MIT · Kar / AI-Native Solutions._
